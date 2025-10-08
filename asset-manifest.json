@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/boityluc-website/static/css/main.1c1f88ed.css",
+    "main.js": "/boityluc-website/static/js/main.d15aa418.js",
+    "index.html": "/boityluc-website/index.html",
+    "main.1c1f88ed.css.map": "/boityluc-website/static/css/main.1c1f88ed.css.map",
+    "main.d15aa418.js.map": "/boityluc-website/static/js/main.d15aa418.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c1f88ed.css",
+    "static/js/main.d15aa418.js"
+  ]
+}
