@@ -1,4 +1,4 @@
-import { Container, Button, Row, Col, Card } from "react-bootstrap";
+import { Container, Row, Col, Card } from "react-bootstrap";
 import { FiZap, FiLock, FiUsers } from "react-icons/fi";
 
 function Home() {
@@ -35,24 +35,7 @@ function Home() {
 
           .home-hero p {
             font-size: 1.3rem;
-            margin-bottom: 2rem;
             color: #f1f1f1;
-          }
-
-          .cta-btn {
-            font-size: 1.1rem;
-            padding: 12px 35px;
-            border-radius: 50px;
-            background: linear-gradient(90deg, #ff512f, #dd2476);
-            border: none;
-            color: white;
-            transition: all 0.3s ease;
-          }
-
-          .cta-btn:hover {
-            background: linear-gradient(90deg, #dd2476, #ff512f);
-            transform: scale(1.08);
-            box-shadow: 0 0 15px rgba(255, 81, 47, 0.8);
           }
 
           /* Features Section */
@@ -109,7 +92,6 @@ function Home() {
         <Container className="content">
           <h1>BoityLuc IT Solutions</h1>
           <p>Driving young businesses with energy, innovation, and tech power 🚀</p>
-          <Button className="cta-btn">Start Your Journey</Button>
         </Container>
       </div>
 
